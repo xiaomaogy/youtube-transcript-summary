@@ -1,0 +1,46 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Generated transcript outputs
+youtube-transcripts/
+transcripts/
+raw_timestamped.txt
+pdf_data.json
+video_data.json
+.video_index.json
+transcript_temp*.vtt
+*.vtt
+*.srt
+*.mp3
+*.mp4
+*.m4a
+*.webm
+*.wav
+*.jpg
+*.jpeg
+*.png
+*.pdf
+
+# Local Claude and Obsidian state
+.claude/settings.local.json
+.agents/
+.obsidian/
+CLAUDE.local.md
+
+# Node/build/editor artifacts
+node_modules/
+dist/
+.DS_Store
+.idea/
+.vscode/
